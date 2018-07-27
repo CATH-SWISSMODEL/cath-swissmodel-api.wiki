@@ -12,6 +12,10 @@
 
 ### Topic closely related to ELIXIR study
 
+Usage/limitations of APIs:
+- Restrict API2 (Get3DModel) to template structures in PDB? I.e. identify by PDB-ID, chain name and start/end instead of sending coordinates. The PDB-info would also be needed for efficient caching of results.
+- Can we link protein sequences to UniProtKB AC with start/end? For API2, this would allow for very simple import into SMR (so far we can "only" handle cases where protein sequenc == full UniProt sequence). For the other APIs this may also be helpful information.
+
 Questions for FunFams:
 - How fast is response time of it? Is it too much if we call it for every target sequence requested by our users (roughly 1 per minute)?
 - Any restrictions on PDB chains in it?
