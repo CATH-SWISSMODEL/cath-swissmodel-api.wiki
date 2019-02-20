@@ -51,3 +51,29 @@
   - Who to involve in InterPro to test it? I suggest to involve them as soon as a working prototype of WF1 is ready...
 - D4: Implementation and documentation tested and verified by PDBe
   - Only using API4 between CATH and PDBe or involvement from SM/SMR needed?
+
+## Minutes
+
+- WF1: regularly update SM models to put in Genome3D & InterPro
+  - Need API1 to test the workflow
+  - Once API1 is available, SWISS-MODEL will run the past 1 year of CAMEO target and assess the model quality, in comparison with models from the SWISS-MODEL automatic modelling pipeline and the SWISS-MODEL Repository.
+  - Handling of multiple alignments: SWISS-MODEL can create models for several alignments, and we can choose the best one based on QMEAN quality estimates.
+  - Questions that are still open:
+    - Are the model coordinates imported into Genome3D with the API, or linked to?
+      - Related is the display of SWISS-MODEL models.
+    - If coordinates are imported: who handles updating the models. Ian proposed to write a script for that purpose.
+    - Regularity of model updates. How does this affect the load on Genome3D if run automatically from SWISS-MODEL.
+    - Submission of full protein models from SWISS-MODEL Repository is not currently possible (Genome3D only accepts domain models) but under consideration. Modelling domains automatically for core species can be considered on the SWISS-MODEL side.
+- WF2: on demand import of 3D structures into InterPro
+  - This is between CATH and InterPro/PDBe. No involvement from SWISS-MODEL needed.
+  - Cross-links: proposal to generalise HEAD requests on API endpoints for all participants in Genome3D (no data exchange, only server log of usage/display)
+- Training:
+  - Web tutorials: consider using TESS within ELIXIR
+  - Videos: Webinar in September 2019
+  - Book chapter: 1 page per Genome3D participants
+- D1: Publish OpenAPI specification for CATH / SWISSMODEL API
+- D2: Documentation / scripts for client implementation of CATH + SWISS-MODEL annotation pipeline
+- D3: Implementation and documentation tested and verified by InterPro
+  - To be done by InterPro
+- D4: Implementation and documentation tested and verified by PDBe 
+  - To be done by PDBe
