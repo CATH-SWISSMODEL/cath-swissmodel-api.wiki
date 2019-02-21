@@ -84,7 +84,7 @@
   - To be done by PDBe
 - Example case study: should be investigated once we have a working WF1 prototype.
 
-Additional points of interest / for future proposals:
+Additional points of interest outside of this project / for future proposals:
 - Model quality estimation: QMEAN for all models submitted to Genome3D
 - General interest in modeling API to replace MODELLER
 - Template selection is a problem for CATH and API1. For now we will build several models and choose but CATH would like to use our expertise there.
