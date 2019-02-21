@@ -58,6 +58,7 @@
   - Need API1 to test the workflow
   - Once API1 is available, SWISS-MODEL will run the past 1 year of CAMEO target and assess the model quality, in comparison with models from the SWISS-MODEL automatic modelling pipeline and the SWISS-MODEL Repository.
   - Handling of multiple alignments: SWISS-MODEL can create models for several alignments, and we can choose the best one based on QMEAN quality estimates.
+  - Proposal doesn't require regular updates of the models once the project ends
   - Questions that are still open:
     - Are the model coordinates imported into Genome3D with the API, or linked to?
       - Related is the display of SWISS-MODEL models.
@@ -72,8 +73,18 @@
   - Videos: Webinar in September 2019
   - Book chapter: 1 page per Genome3D participants
 - D1: Publish OpenAPI specification for CATH / SWISSMODEL API
+  - Done for API2, will use the same tools/methods for API1
 - D2: Documentation / scripts for client implementation of CATH + SWISS-MODEL annotation pipeline
+  - Auto-generated documentation for API endpoint sufficient
+  - Example API client in this repository qualifies
+  - Ian will write a README file describing the 4 APIs + a bit of Sphynx doc, maybe in a separate repository
 - D3: Implementation and documentation tested and verified by InterPro
   - To be done by InterPro
 - D4: Implementation and documentation tested and verified by PDBe 
   - To be done by PDBe
+- Example case study: should be investigated once we have a working WF1 prototype.
+
+Additional points of interest / for future proposals:
+- Model quality estimation: QMEAN for all models submitted to Genome3D
+- General interest in modeling API to replace MODELLER
+- Template selection is a problem for CATH and API1. For now we will build several models and choose but CATH would like to use our expertise there.
